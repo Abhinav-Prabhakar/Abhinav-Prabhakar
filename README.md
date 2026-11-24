@@ -13,6 +13,7 @@
 - [10k](https://github.com/Abhinav-Prabhakar/10k) — Attain mastery in a subject through 10k hours of practice 💪
 - [Askesis](https://github.com/Abhinav-Prabhakar/Askesis) — Philosophy made accessible to GenZ 🧢
 - [Bitstorm](https://github.com/Abhinav-Prabhakar/Bitstorm) — BITSAT Practice 🙋
+- [Blanks](https://github.com/Abhinav-Prabhakar/Blanks) — Fill in the blanks. LaTeX included 🔦
 - [CellularAnalysis](https://github.com/Abhinav-Prabhakar/CellularAnalysis) — Analysis of QPSK, 16-QAM and 64-QAM constellations 🌌
 - [Chunky](https://github.com/Abhinav-Prabhakar/Chunky) — RSVP word chunks 🪵
 - [Elemental](https://github.com/Abhinav-Prabhakar/Elemental) — Duo-style periodic table learning 🧪
@@ -23,7 +24,7 @@
 - [JEETracker](https://github.com/Abhinav-Prabhakar/JEETracker) — Track your JEE Questions 🏋
 - [MLAtoms](https://github.com/Abhinav-Prabhakar/MLAtoms) — Bible of Machine Learning algorithms 🪐
 - [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII 🉑
-- [Papyrus](https://github.com/Abhinav-Prabhakar/Papyrus) — Turn textbooks into tests at scroll speed 📜
+- [QuestionSpace](https://github.com/Abhinav-Prabhakar/QuestionSpace) — Turn textbooks into tests at scroll speed 📜
 - [Redpen](https://github.com/Abhinav-Prabhakar/Redpen) — Adaptive interview assessments with rubric-based scoring 🖍️
 - [Teacher](https://github.com/Abhinav-Prabhakar/Teacher) — An LLM Teacher with whiteboard powers! 🧑‍🏫🪄
 - [Wordy](https://github.com/Abhinav-Prabhakar/Wordy) — Glossy TUI for rare, useful vocabulary 🧋✨
@@ -48,6 +49,7 @@
 - [CodingSubRanking](https://github.com/Abhinav-Prabhakar/CodingSubRanking) — Analysis of the best value coding subscriptions, accounting for both monthly allowance + token consumption per task 🧺
 - [GitCode](https://github.com/Abhinav-Prabhakar/GitCode) — Leetcode, but for Git 🖲️
 - [Jury](https://github.com/Abhinav-Prabhakar/Jury) — An AI judging panel for hackathons 🔮📜
+- [LeetCodeRankStudy](https://github.com/Abhinav-Prabhakar/LeetCodeRankStudy) — Leetcode rank analysis 🧵
 - [LeetGo](https://github.com/Abhinav-Prabhakar/LeetGo) — A tiny bot tracking your LeetCode wins 🔥
 - **Unstop hackathon search**
   - [UnstopAPI](https://github.com/Abhinav-Prabhakar/UnstopAPI) — Search Unstop hackathons with a clean Python API 👀
@@ -71,9 +73,12 @@
 ### 🔌 MCP Servers
 - [AnnasArchiveMCP](https://github.com/Abhinav-Prabhakar/AnnasArchiveMCP) — Rust MCP server for book search and safe downloads 📦
 - [BookDownloaderMCP](https://github.com/Abhinav-Prabhakar/BookDownloaderMCP) — An MCP server for quickly downloading books! 📕
+- [Gap](https://github.com/Abhinav-Prabhakar/Gap) — Drop-in library for MCP integration 📇
+- [MCPScanner](https://github.com/Abhinav-Prabhakar/MCPScanner) — MCP Auditor 🥕
 - [MonkeytypeMCP](https://github.com/Abhinav-Prabhakar/MonkeytypeMCP) — An MCP server for MonkeyType users! ⌨️
 
 ### 🔧 Developer Tools
+- [Aperture](https://github.com/Abhinav-Prabhakar/Aperture) — UI Building blocks for researchers 🧑‍🔬
 - [Beacon](https://github.com/Abhinav-Prabhakar/Beacon) — Cursor wouldn’t let me cook. So I opened my own kitchen. 🧑‍🍳
 - [Board](https://github.com/Abhinav-Prabhakar/Board) — A local-first, collaborative whiteboard app built for devs 📟
 - [Cellar](https://github.com/Abhinav-Prabhakar/Cellar) — A visual field guide to sixteen Homebrew CLI tools 🦹
@@ -113,6 +118,7 @@
 ### 🚚 Logistics & Industry
 - [Dock](https://github.com/Abhinav-Prabhakar/Dock) — Airlines have dynamic pricing. Ships should too. 🚢✈️
 - [Mantle](https://github.com/Abhinav-Prabhakar/Mantle) — Keep the pump alive. 🛢️🔥
+- [RailDarshan](https://github.com/Abhinav-Prabhakar/RailDarshan) — Gallery of Indian Trains 🚂
 - [RakeMeter](https://github.com/Abhinav-Prabhakar/RakeMeter) — Plan the unloading, audit the railway's bill. 🚂
 
 ### 🛍️ Retail & Hospitality
@@ -126,6 +132,7 @@
 ### 🎵 Music & Audio
 - [Gigwire](https://github.com/Abhinav-Prabhakar/Gigwire) — Connecting musicians and venues 🎸🎹
 - [KeyChange](https://github.com/Abhinav-Prabhakar/KeyChange) — Turn any MIDI piano into a keyboard 🎹
+- [Spin](https://github.com/Abhinav-Prabhakar/Spin) — Listen to music together 🎷
 
 ### ♟️ Chess & Games
 - [chess.com](https://github.com/Abhinav-Prabhakar/chess.com) — Chess.com, but offline 🎃
@@ -133,7 +140,9 @@
 - [EloGrapher](https://github.com/Abhinav-Prabhakar/EloGrapher) — Compare your chess rating with friends, do whatever 👀
 - [Lumosity](https://github.com/Abhinav-Prabhakar/Lumosity) — Lumosity, but offline ⛲️
 - [MemorySquared](https://github.com/Abhinav-Prabhakar/MemorySquared) — Improve visual memory 🪩
+- [MeridianStation](https://github.com/Abhinav-Prabhakar/MeridianStation) — First-person escape room 🫆
 - [PiTiles](https://github.com/Abhinav-Prabhakar/PiTiles) — Piano tiles for π, with MIDI support 🥧
+- [Projector](https://github.com/Abhinav-Prabhakar/Projector) — A live Theatre experience 🎭
 - [Tetris](https://github.com/Abhinav-Prabhakar/Tetris) — Variants of Tetris 🍰
 - [ThinkFish2](https://github.com/Abhinav-Prabhakar/ThinkFish2) — MCP server pairing Stockfish with an LLM for chess analysis ♟️
 - [TicTacToeRL](https://github.com/Abhinav-Prabhakar/TicTacToeRL) — TicTacToe, with RL 🐈
