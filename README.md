@@ -22,7 +22,7 @@
 - [Folio](https://github.com/Abhinav-Prabhakar/Folio) — Six classics a day, then a quiz on what stuck 📚🖋️
 - [InteractiveRLCourse](https://github.com/Abhinav-Prabhakar/InteractiveRLCourse) — An approachable guide to RL 🦴🐶
 - [JEETracker](https://github.com/Abhinav-Prabhakar/JEETracker) — Track your JEE Questions 🏋
-- [KannadaLibrary](https://github.com/Abhinav-Prabhakar/KannadaLibrary) — Five graded Kannada volumes and picture guides, free as PDFs 📒
+- [KannadaLibrary](https://github.com/Abhinav-Prabhakar/KannadaLibrary) — PDFs for learning Kannada 📒
 - [MLAtoms](https://github.com/Abhinav-Prabhakar/MLAtoms) — Bible of Machine Learning algorithms 🪐
 - [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII 🉑
 - [QuestionSpace](https://github.com/Abhinav-Prabhakar/QuestionSpace) — Turn textbooks into tests at scroll speed 📜
@@ -98,7 +98,7 @@
 - [LinkVault](https://github.com/Abhinav-Prabhakar/LinkVault) — Offline vault for the chronically curious. AI if you want it. 🗃️✨
 - [Luma](https://github.com/Abhinav-Prabhakar/Luma) — A friendly cat that hears you out while you journal 🐱📓
 - [Meridian](https://github.com/Abhinav-Prabhakar/Meridian) — Every teammate, every timeline, one beautiful calendar ✨
-- [PrinceCodex](https://github.com/Abhinav-Prabhakar/PrinceCodex) — 540 trials across 13 domains to build a life worth entering 👑
+- [PrinceCodex](https://github.com/Abhinav-Prabhakar/PrinceCodex) — A field manual of presence, capability, and a life worth entering. 👑
 - [SageBar](https://github.com/Abhinav-Prabhakar/SageBar) — Stick your goal to the MacOS status bar ⚽️
 - **WhatsApp**
   - [Whatschedule](https://github.com/Abhinav-Prabhakar/Whatschedule) — Fast, resilient Rust CLI for scheduling WhatsApp messages, groups, and media 📦
@@ -117,7 +117,8 @@
 - [Siren](https://github.com/Abhinav-Prabhakar/Siren) — AI agent that dispatches and coordinates fire station crews, vehicles and equipment 🚒
 - [ProjectMetro](https://github.com/Abhinav-Prabhakar/ProjectMetro) — Live-tracking for all Indian metros 🚇🇮🇳
 - [Verge](https://github.com/Abhinav-Prabhakar/Verge) — AI-driven smart traffic monitoring and analytics 🚦
-- [Monsoon](https://github.com/Abhinav-Prabhakar/Monsoon) — A zoomable storm observatory for India's cyclones, clouds and floods ☔️
+- [Monsoon](https://github.com/Abhinav-Prabhakar/Monsoon) — Weather observatory ☔️
+- [BengaluruAtlas](https://github.com/Abhinav-Prabhakar/BengaluruAtlas) — A field guide to Bengaluru 🚢
 
 ### 🚚 Logistics & Industry
 - [Dock](https://github.com/Abhinav-Prabhakar/Dock) — Airlines have dynamic pricing. Ships should too. 🚢✈️
