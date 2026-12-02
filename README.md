@@ -64,7 +64,7 @@
 - [JusticeLeagues](https://github.com/Abhinav-Prabhakar/JusticeLeagues) — Helping citizens organise community efforts in building better societies 🦋
 
 ### 🤖 AI Apps & Agents
-- [DoomForge](https://github.com/Abhinav-Prabhakar/DoomForge) — A 2 M-parameter agent that explores, unlocks and fights through unseen DOOM levels 🎮
+- [DoomForge](https://github.com/Abhinav-Prabhakar/DoomForge) — RL agent that plays DOOM 🎮
 - [Drift](https://github.com/Abhinav-Prabhakar/Drift) — Fast, refined AI image studio 🌈
 - [Frame](https://github.com/Abhinav-Prabhakar/Frame) — Fast, refined AI image studio 🌈
 - [LittleClaw](https://github.com/Abhinav-Prabhakar/LittleClaw) — Minimal OpenClaw + Bubble Tea TUI 🧉
