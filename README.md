@@ -136,7 +136,7 @@
 
 ### 🎵 Music & Audio
 - [Gigwire](https://github.com/Abhinav-Prabhakar/Gigwire) — Connecting musicians and venues 🎸🎹
-- [KeyChange](https://github.com/Abhinav-Prabhakar/KeyChange) — Turn any MIDI piano into a keyboard 🎹
+- [KeyChange](https://github.com/Abhinav-Prabhakar/KeyChange) — Type with your MIDI piano 🎹
 - [Spin](https://github.com/Abhinav-Prabhakar/Spin) — Listen to music together 🎷
 
 ### ♟️ Chess & Games
