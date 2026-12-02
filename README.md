@@ -24,7 +24,7 @@
 - [JEETracker](https://github.com/Abhinav-Prabhakar/JEETracker) — Track your JEE Questions 🏋
 - [KannadaLibrary](https://github.com/Abhinav-Prabhakar/KannadaLibrary) — PDFs for learning Kannada 📒
 - [MLAtoms](https://github.com/Abhinav-Prabhakar/MLAtoms) — Bible of Machine Learning algorithms 🪐
-- [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII 🉑
+- [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII. 🉑
 - [QuestionSpace](https://github.com/Abhinav-Prabhakar/QuestionSpace) — Turn textbooks into tests at scroll speed 📜
 - [Redpen](https://github.com/Abhinav-Prabhakar/Redpen) — Adaptive interview assessments with rubric-based scoring 🖍️
 - [Teacher](https://github.com/Abhinav-Prabhakar/Teacher) — An LLM Teacher with whiteboard powers! 🧑‍🏫🪄
