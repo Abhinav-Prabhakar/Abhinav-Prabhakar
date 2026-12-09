@@ -90,7 +90,6 @@
 - [Defndr](https://github.com/Abhinav-Prabhakar/Defndr) — Decentralised human auth verification 👮
 - [Meow](https://github.com/Abhinav-Prabhakar/Meow) — Vibe-coder friendly Git CLI 😼
 - [Pixello](https://github.com/Abhinav-Prabhakar/Pixello) — Pixellate anything 👽
-- [Portfolio](https://github.com/Abhinav-Prabhakar/Portfolio) — Project showcase 🍿
 - [ReactSpeedrunTools](https://github.com/Abhinav-Prabhakar/ReactSpeedrunTools) — Tools to speedrun development 🏎️
 
 ### ⏱ Productivity & Habits
