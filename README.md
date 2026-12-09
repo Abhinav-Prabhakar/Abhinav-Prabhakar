@@ -152,7 +152,7 @@
 - [MemorySquared](https://github.com/Abhinav-Prabhakar/MemorySquared) — Improve visual memory 🪩
 - [MeridianStation](https://github.com/Abhinav-Prabhakar/MeridianStation) — First-person escape room 🫆
 - [PiTiles](https://github.com/Abhinav-Prabhakar/PiTiles) — Piano tiles for π, with MIDI support 🥧
-- [SeatCheck](https://github.com/Abhinav-Prabhakar/SeatCheck) — Click a seat, see its view: measured angles, sightlines & exits for all 276 🎭
+- [SeatCheck](https://github.com/Abhinav-Prabhakar/SeatCheck) — 276 seats, measured before you book 🎭
 - [Tetris](https://github.com/Abhinav-Prabhakar/Tetris) — Variants of Tetris 🍰
 - [ThinkFish2](https://github.com/Abhinav-Prabhakar/ThinkFish2) — MCP server pairing Stockfish with an LLM for chess analysis ♟️
 - [TicTacToeRL](https://github.com/Abhinav-Prabhakar/TicTacToeRL) — TicTacToe, with RL 🐈
