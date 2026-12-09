@@ -7,11 +7,12 @@
 
 ## Projects
 
-**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess & Games](#%EF%B8%8F-chess--games)
+**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess & Games](#%EF%B8%8F-chess--games)
 
 ### 📚 Learning & Exams
 - [10k](https://github.com/Abhinav-Prabhakar/10k) — Attain mastery in a subject through 10k hours of practice 💪
 - [Askesis](https://github.com/Abhinav-Prabhakar/Askesis) — Philosophy made accessible to GenZ 🧢
+- [BengaliLibrary](https://github.com/Abhinav-Prabhakar/BengaliLibrary) — A six-volume Bengali course, A1 to C2 📖
 - [Bitstorm](https://github.com/Abhinav-Prabhakar/Bitstorm) — BITSAT Practice 🙋
 - [Blanks](https://github.com/Abhinav-Prabhakar/Blanks) — Fill in the blanks. LaTeX included 🔦
 - [CellularAnalysis](https://github.com/Abhinav-Prabhakar/CellularAnalysis) — Analysis of QPSK, 16-QAM and 64-QAM constellations 🌌
@@ -27,6 +28,7 @@
 - [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII. 🉑
 - [QuestionSpace](https://github.com/Abhinav-Prabhakar/QuestionSpace) — Turn textbooks into tests at scroll speed 📜
 - [Redpen](https://github.com/Abhinav-Prabhakar/Redpen) — Adaptive interview assessments with rubric-based scoring 🖍️
+- [SpanishLibrary](https://github.com/Abhinav-Prabhakar/SpanishLibrary) — A six-volume Spanish course, A1 to C2 📕
 - [Teacher](https://github.com/Abhinav-Prabhakar/Teacher) — An LLM Teacher with whiteboard powers! 🧑‍🏫🪄
 - [Wordy](https://github.com/Abhinav-Prabhakar/Wordy) — Glossy TUI for rare, useful vocabulary 🧋✨
 
@@ -88,6 +90,7 @@
 - [Defndr](https://github.com/Abhinav-Prabhakar/Defndr) — Decentralised human auth verification 👮
 - [Meow](https://github.com/Abhinav-Prabhakar/Meow) — Vibe-coder friendly Git CLI 😼
 - [Pixello](https://github.com/Abhinav-Prabhakar/Pixello) — Pixellate anything 👽
+- [Portfolio](https://github.com/Abhinav-Prabhakar/Portfolio) — Project showcase 🍿
 - [ReactSpeedrunTools](https://github.com/Abhinav-Prabhakar/ReactSpeedrunTools) — Tools to speedrun development 🏎️
 
 ### ⏱ Productivity & Habits
@@ -125,6 +128,9 @@
 - [Mantle](https://github.com/Abhinav-Prabhakar/Mantle) — Keep the pump alive. 🛢️🔥
 - [RailDarshan](https://github.com/Abhinav-Prabhakar/RailDarshan) — Gallery of Indian Trains 🚂
 - [RakeMeter](https://github.com/Abhinav-Prabhakar/RakeMeter) — Plan the unloading, audit the railway's bill. 🚂
+
+### 📈 Finance & Data
+- [FundingExplorer](https://github.com/Abhinav-Prabhakar/FundingExplorer) — Every round, in view. 💸
 
 ### 🛍️ Retail & Hospitality
 - [Brew](https://github.com/Abhinav-Prabhakar/Brew) — The cafe that learns. 🥐🤎
