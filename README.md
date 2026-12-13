@@ -64,6 +64,7 @@
 - [CNPDepartment](https://github.com/Abhinav-Prabhakar/CNPDepartment) — Student Managed Clubs and GUIITAR Projects at GSFC University. 🏄
 - [CodingClub](https://github.com/Abhinav-Prabhakar/CodingClub) — Windows XP Style Landing for our college's coding club 📟
 - [JusticeLeagues](https://github.com/Abhinav-Prabhakar/JusticeLeagues) — Helping citizens organise community efforts in building better societies 🦋
+- [Kindred](https://github.com/Abhinav-Prabhakar/Kindred) — Find your kind of good. 🤝
 
 ### 🤖 AI Apps & Agents
 - [DoomForge](https://github.com/Abhinav-Prabhakar/DoomForge) — RL agent that plays DOOM 🎮
@@ -133,6 +134,7 @@
 
 ### 🛍️ Retail & Hospitality
 - [Brew](https://github.com/Abhinav-Prabhakar/Brew) — The cafe that learns. 🥐🤎
+- [GroceryRun](https://github.com/Abhinav-Prabhakar/GroceryRun) — The grocery run you can walk 🛒
 - [Parlor](https://github.com/Abhinav-Prabhakar/Parlor) — Every store, every channel, one clear picture. 🛍️
 
 ### 🌱 Hardware & IoT
@@ -145,6 +147,8 @@
 - [Spin](https://github.com/Abhinav-Prabhakar/Spin) — Listen to music together 🎷
 
 ### ♟️ Chess & Games
+- [Abyssal](https://github.com/Abhinav-Prabhakar/Abyssal) — The deep, rendered. 🌊
+- [Bookmove](https://github.com/Abhinav-Prabhakar/Bookmove) — Reassess your chess, in the browser ♟️
 - [chess.com](https://github.com/Abhinav-Prabhakar/chess.com) — Chess.com, but offline 🎃
 - [Chessbook](https://github.com/Abhinav-Prabhakar/Chessbook) — Chess opening repertoire trainer 🏁
 - [EloGrapher](https://github.com/Abhinav-Prabhakar/EloGrapher) — Compare your chess rating with friends, do whatever 👀
