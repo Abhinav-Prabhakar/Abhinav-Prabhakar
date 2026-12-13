@@ -7,7 +7,7 @@
 
 ## Projects
 
-**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess & Games](#%EF%B8%8F-chess--games)
+**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess](#%EF%B8%8F-chess) · [Games](#-games) · [3D & Simulation](#-3d--simulation)
 
 ### 📚 Learning & Exams
 - [10k](https://github.com/Abhinav-Prabhakar/10k) — Attain mastery in a subject through 10k hours of practice 💪
@@ -136,6 +136,7 @@
 - [Brew](https://github.com/Abhinav-Prabhakar/Brew) — The cafe that learns. 🥐🤎
 - [GroceryRun](https://github.com/Abhinav-Prabhakar/GroceryRun) — The grocery run you can walk 🛒
 - [Parlor](https://github.com/Abhinav-Prabhakar/Parlor) — Every store, every channel, one clear picture. 🛍️
+- [SeatCheck](https://github.com/Abhinav-Prabhakar/SeatCheck) — 276 seats, measured before you book 🎭
 
 ### 🌱 Hardware & IoT
 - [Vera](https://github.com/Abhinav-Prabhakar/Vera) — Hydroponic Greenhouse on ESP8266 hardware 🌱
@@ -146,17 +147,20 @@
 - [KeyChange](https://github.com/Abhinav-Prabhakar/KeyChange) — Type with your MIDI piano 🎹
 - [Spin](https://github.com/Abhinav-Prabhakar/Spin) — Listen to music together 🎷
 
-### ♟️ Chess & Games
-- [Abyssal](https://github.com/Abhinav-Prabhakar/Abyssal) — The deep, rendered. 🌊
+### ♟️ Chess
 - [Bookmove](https://github.com/Abhinav-Prabhakar/Bookmove) — Reassess your chess, in the browser ♟️
 - [chess.com](https://github.com/Abhinav-Prabhakar/chess.com) — Chess.com, but offline 🎃
 - [Chessbook](https://github.com/Abhinav-Prabhakar/Chessbook) — Chess opening repertoire trainer 🏁
 - [EloGrapher](https://github.com/Abhinav-Prabhakar/EloGrapher) — Compare your chess rating with friends, do whatever 👀
+- [ThinkFish2](https://github.com/Abhinav-Prabhakar/ThinkFish2) — MCP server pairing Stockfish with an LLM for chess analysis ♟️
+
+### 🎮 Games
 - [Lumosity](https://github.com/Abhinav-Prabhakar/Lumosity) — Lumosity, but offline ⛲️
 - [MemorySquared](https://github.com/Abhinav-Prabhakar/MemorySquared) — Improve visual memory 🪩
 - [MeridianStation](https://github.com/Abhinav-Prabhakar/MeridianStation) — First-person escape room 🫆
 - [PiTiles](https://github.com/Abhinav-Prabhakar/PiTiles) — Piano tiles for π, with MIDI support 🥧
-- [SeatCheck](https://github.com/Abhinav-Prabhakar/SeatCheck) — 276 seats, measured before you book 🎭
 - [Tetris](https://github.com/Abhinav-Prabhakar/Tetris) — Variants of Tetris 🍰
-- [ThinkFish2](https://github.com/Abhinav-Prabhakar/ThinkFish2) — MCP server pairing Stockfish with an LLM for chess analysis ♟️
 - [TicTacToeRL](https://github.com/Abhinav-Prabhakar/TicTacToeRL) — TicTacToe, with RL 🐈
+
+### 🌊 3D & Simulation
+- [Abyssal](https://github.com/Abhinav-Prabhakar/Abyssal) — The deep, rendered. 🌊
