@@ -24,6 +24,7 @@
 - [InteractiveRLCourse](https://github.com/Abhinav-Prabhakar/InteractiveRLCourse) — An approachable guide to RL 🦴🐶
 - [JEETracker](https://github.com/Abhinav-Prabhakar/JEETracker) — Track your JEE Questions 🏋
 - [KannadaLibrary](https://github.com/Abhinav-Prabhakar/KannadaLibrary) — PDFs for learning Kannada 📒
+- [LLMsExplained](https://github.com/Abhinav-Prabhakar/LLMsExplained) — How attention works, drawn by hand 🧠
 - [MLAtoms](https://github.com/Abhinav-Prabhakar/MLAtoms) — Bible of Machine Learning algorithms 🪐
 - [PAO](https://github.com/Abhinav-Prabhakar/PAO) — Memorize numbers in PAO, drawn in ASCII. 🉑
 - [QuestionSpace](https://github.com/Abhinav-Prabhakar/QuestionSpace) — Turn textbooks into tests at scroll speed 📜
