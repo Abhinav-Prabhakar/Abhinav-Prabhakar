@@ -7,7 +7,7 @@
 
 ## Projects
 
-**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess](#%EF%B8%8F-chess) · [Games](#-games) · [3D & Simulation](#-3d--simulation)
+**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Maritime](#-maritime) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess](#%EF%B8%8F-chess) · [Games](#-games)
 
 ### 📚 Learning & Exams
 - [10k](https://github.com/Abhinav-Prabhakar/10k) — Attain mastery in a subject through 10k hours of practice 💪
@@ -124,10 +124,13 @@
 - [BengaluruAtlas](https://github.com/Abhinav-Prabhakar/BengaluruAtlas) — A field guide to Bengaluru 🚢
 
 ### 🚚 Logistics & Industry
-- [Dock](https://github.com/Abhinav-Prabhakar/Dock) — Airlines have dynamic pricing. Ships should too. 🚢✈️
 - [Mantle](https://github.com/Abhinav-Prabhakar/Mantle) — Keep the pump alive. 🛢️🔥
 - [RailDarshan](https://github.com/Abhinav-Prabhakar/RailDarshan) — Gallery of Indian Trains 🚂
 - [RakeMeter](https://github.com/Abhinav-Prabhakar/RakeMeter) — Plan the unloading, audit the railway's bill. 🚂
+
+### ⚓ Maritime
+- [Abyssal](https://github.com/Abhinav-Prabhakar/Abyssal) — The deep, rendered. 🌊
+- [Dock](https://github.com/Abhinav-Prabhakar/Dock) — Airlines have dynamic pricing. Ships should too. 🚢✈️
 
 ### 📈 Finance & Data
 - [FundingExplorer](https://github.com/Abhinav-Prabhakar/FundingExplorer) — Every round, in view. 💸
@@ -161,6 +164,3 @@
 - [PiTiles](https://github.com/Abhinav-Prabhakar/PiTiles) — Piano tiles for π, with MIDI support 🥧
 - [Tetris](https://github.com/Abhinav-Prabhakar/Tetris) — Variants of Tetris 🍰
 - [TicTacToeRL](https://github.com/Abhinav-Prabhakar/TicTacToeRL) — TicTacToe, with RL 🐈
-
-### 🌊 3D & Simulation
-- [Abyssal](https://github.com/Abhinav-Prabhakar/Abyssal) — The deep, rendered. 🌊
