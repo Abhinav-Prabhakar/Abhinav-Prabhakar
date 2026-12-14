@@ -7,7 +7,7 @@
 
 ## Projects
 
-**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding & Hackathons](#-coding--hackathons) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Maritime](#-maritime) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess](#%EF%B8%8F-chess) · [Games](#-games)
+**Jump to:** [Learning](#-learning--exams) · [Definitions](#-one-liner-definitions) · [Coding Practice](#-coding-practice) · [Hackathon Tools](#-hackathon-tools) · [Campus](#-campus--community) · [AI Apps](#-ai-apps--agents) · [MCP Servers](#-mcp-servers) · [Dev Tools](#-developer-tools) · [Productivity](#-productivity--habits) · [Health & Food](#-health--food) · [Safety & Cities](#-safety-law--cities) · [Logistics](#-logistics--industry) · [Maritime](#-maritime) · [Finance & Data](#-finance--data) · [Retail](#%EF%B8%8F-retail--hospitality) · [Hardware](#-hardware--iot) · [Music & Audio](#-music--audio) · [Chess](#%EF%B8%8F-chess) · [Games](#-games)
 
 ### 📚 Learning & Exams
 - [10k](https://github.com/Abhinav-Prabhakar/10k) — Attain mastery in a subject through 10k hours of practice 💪
@@ -48,13 +48,15 @@
 - **Law**
   - [LegalDefinitions](https://github.com/Abhinav-Prabhakar/LegalDefinitions) — Learn US law one-liner definitions ⚖️
 
-### 💻 Coding & Hackathons
+### 💻 Coding Practice
 - [AnttiCP](https://github.com/Abhinav-Prabhakar/AnttiCP) — An interactive, visual edition of Antti Laaksonen's Guide to Competitive Programming 🧑‍🏭
 - [CodingSubRanking](https://github.com/Abhinav-Prabhakar/CodingSubRanking) — Analysis of the best value coding subscriptions, accounting for both monthly allowance + token consumption per task 🧺
 - [GitCode](https://github.com/Abhinav-Prabhakar/GitCode) — Leetcode, but for Git 🖲️
-- [Jury](https://github.com/Abhinav-Prabhakar/Jury) — An AI judging panel for hackathons 🔮📜
 - [LeetCodeRankStudy](https://github.com/Abhinav-Prabhakar/LeetCodeRankStudy) — Leetcode rank analysis 🧵
 - [LeetGo](https://github.com/Abhinav-Prabhakar/LeetGo) — A tiny bot tracking your LeetCode wins 🔥
+
+### 🧰 Hackathon Tools
+- [Jury](https://github.com/Abhinav-Prabhakar/Jury) — An AI judging panel for hackathons 🔮📜
 - **Unstop hackathon search**
   - [UnstopAPI](https://github.com/Abhinav-Prabhakar/UnstopAPI) — Search Unstop hackathons with a clean Python API 👀
   - [UnstopCLI](https://github.com/Abhinav-Prabhakar/UnstopCLI) — Search Unstop hackathons from your terminal ⚡
